@@ -6,6 +6,7 @@ For basic setup steps for this repo, please check README.
 This is more of random notes for React JS
 
 ## Arrow function vs named function
+-- An abbreviated version of this: https://frontarm.com/james-k-nelson/when-to-use-arrow-functions/
 ### Pros
 1. Arrows prevent this bugs
 
