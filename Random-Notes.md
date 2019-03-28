@@ -22,8 +22,8 @@ If performance is important for your component, you’ll want to define any arro
 One way of accomplishing this would be to define all your arrow functions in the constructor. Of course, this would become unwieldy for any reasonably complex component, and wouldn’t really have any benefit over simply using Function.prototype.bind.
 
 ### Rules of thumb:
-If your environment supports arrow methods, you can use them for all methods.
+1. If your environment supports arrow methods, you can use them for all methods.
 
-Use arrow functions within render. It’s ok. I promise.
+2. Use arrow functions within render. It’s ok. I promise.
 
-If performance becomes an issue, check whether arrow functions are causing PureComponent or shouldComponentUpdate to make unnecessary updates.
+3. If performance becomes an issue, check whether arrow functions are causing PureComponent or shouldComponentUpdate to make unnecessary updates.
